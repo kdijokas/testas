@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A modern static website — clean design, fast performance, built to last.">
+  <title>Horizon — Build Something Beautiful</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a href="#" class="logo">Horizon</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact" class="nav-cta">Get in touch</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="hero-label reveal">Static · Fast · Yours</p>
+        <h1 class="hero-title reveal">
+          Build something<br>
+          <em>beautiful</em> on the web
+        </h1>
+        <p class="hero-desc reveal">
+          A lightweight, hand-crafted static site. No frameworks, no bloat —
+          just clean HTML, CSS, and JavaScript that loads instantly.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#work" class="btn btn-primary">View our work</a>
+          <a href="#about" class="btn btn-ghost">Learn more</a>
+        </div>
+        <div class="hero-stats reveal">
+          <div class="stat">
+            <span class="stat-value">&lt;1s</span>
+            <span class="stat-label">Load time</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">0</span>
+            <span class="stat-label">Dependencies</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">100%</span>
+            <span class="stat-label">Static</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section work">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Selected work</span>
+          <h2>Projects that speak for themselves</h2>
+        </div>
+        <div class="work-grid">
+          <article class="work-card reveal">
+            <div class="work-card-visual work-card-visual--1"></div>
+            <div class="work-card-body">
+              <span class="work-card-tag">Branding</span>
+              <h3>Aurora Studio</h3>
+              <p>Visual identity and web presence for a creative agency.</p>
+            </div>
+          </article>
+          <article class="work-card reveal">
+            <div class="work-card-visual work-card-visual--2"></div>
+            <div class="work-card-body">
+              <span class="work-card-tag">Product</span>
+              <h3>Flow Dashboard</h3>
+              <p>Analytics interface with a focus on clarity and speed.</p>
+            </div>
+          </article>
+          <article class="work-card reveal">
+            <div class="work-card-visual work-card-visual--3"></div>
+            <div class="work-card-body">
+              <span class="work-card-tag">Editorial</span>
+              <h3>Field Notes</h3>
+              <p>A reading experience built for long-form storytelling.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">What we do</span>
+          <h2>Everything you need, nothing you don't</h2>
+        </div>
+        <div class="services-grid">
+          <div class="service-card reveal">
+            <div class="service-icon">01</div>
+            <h3>Design</h3>
+            <p>Thoughtful layouts and typography that feel intentional on every screen size.</p>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon">02</div>
+            <h3>Development</h3>
+            <p>Semantic markup and performant code that search engines and users love.</p>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon">03</div>
+            <h3>Deployment</h3>
+            <p>Host anywhere — GitHub Pages, Netlify, Vercel, or your own server.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container about-grid">
+        <div class="about-text reveal">
+          <span class="section-label">About</span>
+          <h2>Static doesn't mean simple</h2>
+          <p>
+            This site is built with pure web standards — no build step required.
+            Open the files, edit them, deploy them. The web was designed for this.
+          </p>
+          <p>
+            Fast, accessible, and maintainable. That's the promise of a well-crafted
+            static website, and it's a promise we keep.
+          </p>
+        </div>
+        <div class="about-visual reveal" aria-hidden="true">
+          <div class="code-block">
+            <div class="code-header">
+              <span></span><span></span><span></span>
+            </div>
+            <pre><code><span class="code-tag">&lt;!DOCTYPE html&gt;</span>
+<span class="code-tag">&lt;html</span> <span class="code-attr">lang</span>=<span class="code-str">"en"</span><span class="code-tag">&gt;</span>
+  <span class="code-tag">&lt;head&gt;</span>
+    <span class="code-tag">&lt;title&gt;</span>Horizon<span class="code-tag">&lt;/title&gt;</span>
+    <span class="code-tag">&lt;link</span> <span class="code-attr">rel</span>=<span class="code-str">"stylesheet"</span>
+          <span class="code-attr">href</span>=<span class="code-str">"css/style.css"</span><span class="code-tag">&gt;</span>
+  <span class="code-tag">&lt;/head&gt;</span>
+  <span class="code-tag">&lt;body&gt;</span>
+    <span class="code-comment">&lt;!-- That's it. --&gt;</span>
+  <span class="code-tag">&lt;/body&gt;</span>
+<span class="code-tag">&lt;/html&gt;</span></code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <div class="contact-box reveal">
+          <h2>Ready to start?</h2>
+          <p>Tell us about your project and we'll get back to you within a day.</p>
+          <form class="contact-form" id="contact-form">
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required>
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send message</button>
+          </form>
+          <p class="form-success" id="form-success" hidden>Thanks! Your message has been received.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#" class="logo">Horizon</a>
+      <p>&copy; 2026 Horizon. Built with HTML, CSS &amp; JS.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

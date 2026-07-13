@@ -4,7 +4,8 @@
     "description": "A simple Node.js Express app with two endpoints",
     "main": "index.js",
     "scripts": {
-      "start": "node index.js"
+      "start": "node index.js",
+      "serve": "npx --yes serve . -p 8080"
     },
     "keywords": [
       "express",
